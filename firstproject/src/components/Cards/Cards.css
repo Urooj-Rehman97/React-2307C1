@@ -1,0 +1,32 @@
+.cards-img {
+    height: 200px;
+    width: 100%;
+
+}
+
+.img {
+    
+    display: flex;
+    justify-content: center;
+
+}
+
+.card {
+
+    width: 200px;
+    padding: 10px;
+    margin: auto;
+    background-color: rgb(245, 197, 180);
+}
+.button{
+    border: none;
+    padding: 10px;
+    background-color: rgb(238, 166, 140);
+    width: 100%;
+}
+.btn-div{
+   
+    display: flex;
+    justify-content: center;
+
+}
